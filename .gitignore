@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+bin/
+/server
+/client
+
+# Test & coverage
+*.test
+*.out
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
